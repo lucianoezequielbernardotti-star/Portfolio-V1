@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="portfolio.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header class="header-main">
+      <div class="header-title">
+        <h1 class="name"><b> &lt;/Luciano.E.Bernardotti&gt;: </b></h1>
+        <h2 class="title">Full stack developer Jr.</h2>
+      </div>
+      <nav class="nav-bar">
+        <ul class="top-nav">
+          <a class="nav-bar-button" href="https://github.com/?locale=es-419">
+            <img
+              src="./assets/whatsapp-icon.png"
+              alt=""
+              id="whatsapp-button-icon"
+            /> </a
+          ><a class="nav-bar-button" href="https://github.com/?locale=es-419">
+            <img
+              src="./assets/facebook-icon.png"
+              alt=""
+              class="button-icon"
+            /> </a
+          ><a class="nav-bar-button" href="https://github.com/?locale=es-419">
+            <img src="./assets/instagram-icon.png" alt="" class="button-icon" />
+          </a>
+          <a class="nav-bar-button" href="https://github.com/?locale=es-419">
+            <img src="./assets/github-icon.svg" alt="" class="button-icon" />
+          </a>
+        </ul>
+      </nav>
+    </header>
+    <div class="body-main-container">
+        <div class="side-bar"><br>
+            <ul class="side-nav">
+                <h2><b>Secciones:</b></h3>
+                <button class="side-bar-button" onclick="changeSite('./introduccion.html')">Introduccion</button><br><br>
+                <button class="side-bar-button" onclick="changeSite('./sobre-mi.html')">Sobre mi</button><br><br>
+                <button class="side-bar-button" onclick="changeSite('./estudios.html')">Estudios</button><br><br>
+                <button class="side-bar-button" onclick="changeSite('./proyectos.html')">Proyectos</button><br><br>
+                <button class="side-bar-button" onclick="changeSite('./habilidades.html')">Habilidades</button><br><br>
+                <button class="side-bar-button" onclick="changeSite('./experiencia.html')">Experiencia</button><br><br>
+            </ul>
+        </div>
+        <iframe src="./introduccion.html" frameborder="0" id="iframe-main"></iframe>
+    </div>
+    <script>
+      function changeSite(url) {
+      document.getElementById('iframe-main').src = url;
+      }
+    </script>
+  </body>
+</html>
+<!-- base:https://aadi.is-a.dev/ -->
