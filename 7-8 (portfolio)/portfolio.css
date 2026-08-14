@@ -32,6 +32,8 @@ body{
   background-color: whitesmoke;
 }
 .header-main {
+  position: sticky;
+  top: 0;
   display: flex;
   background-color: black;
 }
@@ -47,8 +49,9 @@ body{
   color: white;
 }
 .side-bar {
-  background-color: aqua;
-  width: 10vw;
+  text-align: center;
+  background-color: #363636;
+  width: 15vw;
   height: 100vh;
 }
 .side-bar-button {
